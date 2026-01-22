@@ -1,0 +1,31 @@
+body{
+    background-image:url(https://blob.gifcities.org/gifcities/7662AE4YKYJQHOJE4RL746AQ6DUFBTGT.gif); 
+}
+
+#container{
+    background-color: black;
+    color: white;
+    margin: 5% 10%;
+    padding: 3%;
+    border: 5px solid cyan;
+    font-family: Comic Sans MS;
+}
+
+.datum{
+    color: rgb(236, 198, 29);
+    font-weight: bold;
+}
+
+.post{
+    border: 1px solid rgb(134, 26, 93);
+    margin: 3% 0%;
+    padding: 1%;
+}
+
+hr{
+    border: 1px dashed cyan;
+}
+
+h3{
+    text-decoration: underline;
+}
